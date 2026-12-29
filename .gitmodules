@@ -1,5 +1,19 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "RGenData"]
+	path = RGenData
+	url = https://github.com/cran/RGenData
+[submodule "RImpact"]
+	path = RImpact
+	url = https://github.com/cran/RImpact
+[submodule "RProbSup"]
+	path = RProbSup
+	url = https://github.com/cran/RProbSup
+[submodule "RSmallTelescopes"]
+	path = RSmallTelescopes
+	url = https://github.com/cran/RSmallTelescopes
+[submodule "RTaxometrics"]
+	path = RTaxometrics
+	url = https://github.com/cran/RTaxometrics
